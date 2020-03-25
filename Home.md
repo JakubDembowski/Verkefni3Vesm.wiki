@@ -33,3 +33,7 @@ DC motor og Transistors
 > Hver er munurinn á NPN og PNP transistorum?
   * Both p-n-p and the n-p-n transistors are the basic transistors which come under the category of bipolar junction transistors. These are used in the various amplifications circuits and the modulating circuits. The most frequent one among its applications is it’s fully ON and the OFF operating mode which is referred to as switch.
 
+> Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
+
+> Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í Lesson 13. DC Motors?
+
